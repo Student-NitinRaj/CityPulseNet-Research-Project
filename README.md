@@ -4,7 +4,7 @@
 
 ## Overview
 CityPulseNet is an AI-powered dashboard that analyzes citizen complaints and social media sentiment. This repository contains the deployment of our advanced Ensemble Machine Learning model (Random Forest, XGBoost, Logistic Regression, Naive Bayes) combined with TF-IDF vectorization to classify text data with 98.8% accuracy.
-
+app link:- https://citypulsenet-research-project-website.streamlit.app/
 ## Datasets Integrated
 - 🗽 **NYC 311 Service Requests**
 - 🌬️ **Chicago 311 Complaints**
